@@ -42,8 +42,8 @@
      "@position" : 1,
      "@stereo" : false,
      "@type" : 0,
-     "Gain" : 0.250,
-     "Level" : 0.650
+    "Gain" : 0.200,
+    "Level" : 0.620
     },
     "block2" : {
      "@bypassvolume" : 1.0,
@@ -62,10 +62,10 @@
      "Hum" : 0.300,
      "Master" : 0.750,
      "Mid" : 0.650,
-     "Presence" : 0.700,
+    "Presence" : 0.550,
      "Ripple" : 0.400,
      "Sag" : 0.450,
-     "Treble" : 0.550
+    "Treble" : 0.500
     },
     "block3" : {
      "@enabled" : true,
@@ -77,14 +77,14 @@
      "LowFreq" : 110.0,
      "LowQ" : 0.7070,
      "LowGain" : -1.0,
-     "MidFreq" : 1500.0,
+    "MidFreq" : 1350.0,
      "MidQ" : 0.7070,
-     "MidGain" : 3.0,
+    "MidGain" : 1.5,
      "HighFreq" : 4400.0,
      "HighQ" : 0.60,
-     "HighGain" : 0.0,
-     "LowCut" : 100.0,
-     "HighCut" : 20100.0,
+    "HighGain" : -1.0,
+    "LowCut" : 100.0,
+    "HighCut" : 7800.0,
      "Level" : 0.0
     },
     "block4" : {
@@ -97,11 +97,11 @@
      "@type" : 0,
      "Attack" : 0.0400,
      "Knee" : 6.0,
-     "Level" : 0.0,
+    "Level" : 0.5,
      "Mix" : 0.600,
      "Ratio" : 1,
      "Release" : 0.2500,
-     "Threshold" : -20.0
+    "Threshold" : -22.0
     },
     "block5" : {
      "@enabled" : true,
@@ -117,7 +117,7 @@
      "WaveShape" : 2,
      "Tone" : 0.50,
      "Spread" : 0.600,
-     "Mix" : 0.150,
+    "Mix" : 0.120,
      "Level" : 0.0,
      "SyncSelect1" : 6,
      "TempoSync1" : false
@@ -144,9 +144,9 @@
      "@model" : "HD2_CabMicIr_4x12BritV30",
      "Angle" : 0.0,
      "Distance" : 1.0,
-     "HighCut" : 20100.0,
+    "HighCut" : 7800.0,
      "Level" : 0.0,
-     "LowCut" : 19.90,
+    "LowCut" : 90.0,
      "Mic" : 0,
      "Position" : 0.0
     },
