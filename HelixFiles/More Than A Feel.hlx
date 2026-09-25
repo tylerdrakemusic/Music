@@ -1,13 +1,13 @@
 {
  "data" : {
   "device" : 2162694,
-  "device_version" : 57737216,
+  "device_version" : 58720256,
   "meta" : {
    "application" : "HX Edit",
-   "appversion" : 57671680,
+   "appversion" : 58851328,
    "build_sha" : "v3.70-10-ge773a6f",
-   "modifieddate" : 1731557642,
-   "name" : "More Than a Feeling Lead"
+   "modifieddate" : 1790352429,
+   "name" : "More Than a Feel"
   },
   "tone" : {
    "controller" : {
@@ -43,20 +43,30 @@
      "@path" : 0,
      "@position" : 1,
      "@type" : 3,
-     "Bass" : 0.600,
-     "Bias" : 0.600,
+     "Bass" : 0.60,
+     "Bias" : 0.60,
      "BiasX" : 0.50,
-     "ChVol" : 0.600,
+     "ChVol" : 0.60,
      "Drive" : 0.560,
      "Hum" : 0.250,
-     "Master" : 0.800,
+     "Master" : 0.80,
      "Mid" : 0.650,
      "Presence" : 0.480,
      "Ripple" : 0.350,
-     "Sag" : 0.500,
+     "Sag" : 0.50,
      "Treble" : 0.580
     },
     "block2" : {
+     "125Hz" : 0.0,
+     "16kHz" : 0.0,
+     "1kHz" : 0.0,
+     "250Hz" : 1.0,
+     "2kHz" : 2.0,
+     "31p25Hz" : 0.0,
+     "4kHz" : 1.50,
+     "500Hz" : -3.0,
+     "62p5Hz" : 0.0,
+     "8kHz" : 0.50,
      "@enabled" : true,
      "@model" : "HD2_EQGraphic10Band",
      "@no_snapshot_bypass" : false,
@@ -64,16 +74,6 @@
      "@position" : 2,
      "@stereo" : false,
      "@type" : 0,
-     "31p25Hz" : 0.0,
-     "62p5Hz" : 0.0,
-     "125Hz" : 0.0,
-     "250Hz" : 1.0,
-     "500Hz" : -3.0,
-     "1kHz" : 0.0,
-     "2kHz" : 2.0,
-     "4kHz" : 1.50,
-     "8kHz" : 0.50,
-     "16kHz" : 0.0,
      "Level" : 0.0
     },
     "block3" : {
@@ -84,16 +84,16 @@
      "@position" : 3,
      "@stereo" : true,
      "@type" : 1,
-     "Speed" : 0.200,
      "Depth" : 0.350,
-     "Predelay" : 0.320,
-     "WaveShape" : 2,
-     "Tone" : 0.50,
-     "Spread" : 1.0,
-     "Mix" : 0.220,
      "Level" : 0.0,
+     "Mix" : 0.220,
+     "Predelay" : 0.320,
+     "Speed" : 0.20,
+     "Spread" : 1.0,
      "SyncSelect1" : 6,
-     "TempoSync1" : false
+     "TempoSync1" : false,
+     "Tone" : 0.50,
+     "WaveShape" : 2
     },
     "block4" : {
      "@enabled" : true,
@@ -104,15 +104,15 @@
      "@stereo" : false,
      "@trails" : false,
      "@type" : 7,
-     "Time" : 0.2350,
      "Feedback" : 0.120,
-     "Scale" : 0.750,
-     "Noise" : 0.150,
-     "Mix" : 0.180,
-     "Level" : 0.0,
      "Headroom" : 0.0,
+     "Level" : 0.0,
+     "Mix" : 0.180,
+     "Noise" : 0.150,
+     "Scale" : 1.0,
      "SyncSelect1" : 6,
-     "TempoSync1" : false
+     "TempoSync1" : false,
+     "Time" : 0.2350
     },
     "cab0" : {
      "@enabled" : true,
@@ -135,9 +135,9 @@
     "inputB" : {
      "@input" : 0,
      "@model" : "HelixStomp_AppDSPFlowInput",
-     "decay" : 0.30,
-     "noiseGate" : true,
-     "threshold" : -60.0
+     "decay" : 0.50,
+     "noiseGate" : false,
+     "threshold" : -48.0
     },
     "join" : {
      "@enabled" : true,
@@ -177,14 +177,6 @@
    "dsp1" : {},
    "footswitch" : {
     "dsp0" : {
-     "block0" : {
-      "@fs_enabled" : true,
-      "@fs_index" : 0,
-      "@fs_label" : "Volume",
-      "@fs_ledcolor" : 3407872,
-      "@fs_momentary" : false,
-      "@fs_primary" : true
-     },
      "block2" : {
       "@fs_enabled" : true,
       "@fs_index" : 3,
@@ -315,11 +307,17 @@
     "@variax_lockctrls" : 0,
     "@variax_magmode" : false,
     "@variax_model" : 0,
+    "@variax_str1level" : 1.0,
     "@variax_str1tuning" : 0,
+    "@variax_str2level" : 1.0,
     "@variax_str2tuning" : 0,
+    "@variax_str3level" : 1.0,
     "@variax_str3tuning" : 0,
+    "@variax_str4level" : 1.0,
     "@variax_str4tuning" : 0,
+    "@variax_str5level" : 1.0,
     "@variax_str5tuning" : 0,
+    "@variax_str6level" : 1.0,
     "@variax_str6tuning" : 0,
     "@variax_toneknob" : -0.10,
     "@variax_volumeknob" : -0.10
