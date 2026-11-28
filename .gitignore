@@ -50,6 +50,11 @@ Thumbs.db
 # Env / secrets
 .env
 .env.local
+.env*
+*.env
+secrets.*
+*.key
+*.pem
 
 # FR-20260423-sibling-gitignore-parity
 *.pyo
