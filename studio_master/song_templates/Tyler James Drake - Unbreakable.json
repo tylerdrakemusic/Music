@@ -1,0 +1,116 @@
+{
+  "title": "Unbreakable",
+  "artist": "Tyler James Drake",
+  "original_artist": "",
+  "key": "Em",
+  "bpm": "133",
+  "sections": [
+    {
+      "name": "Intro",
+      "lines": [
+        {
+          "chords": "Em9 | Em9 | A7sus4 | A7sus4",
+          "lyrics": ""
+        },
+        {
+          "chords": "Em9 | Em9 | A7sus4 | A7sus4",
+          "lyrics": ""
+        }
+      ]
+    },
+    {
+      "name": "Verse 1",
+      "lines": [
+        {
+          "chords": "Em | Em | Em | Em",
+          "lyrics": "Got me thinking after all these years, all we shared means nothing no more."
+        },
+        {
+          "chords": "A | A | Em | Em",
+          "lyrics": "Feels like thorns cutting through my skin with every battle why you keeping score?."
+        },
+        {
+          "chords": "C | A | Em | Em",
+          "lyrics": "Nobody ever wins.  I can't give up and I won't give in"
+        },
+        {
+          "chords": "Em | Em | Em | Em",
+          "lyrics": "Crawling on my hands and knees through broken glass, it cuts and bleeds"
+        },
+        {
+          "chords": "A | A | Em | Em",
+          "lyrics": "When can I get to the other side?  Find my peace, I won't concede."
+        },
+        {
+          "chords": "C | A | Em | Em",
+          "lyrics": "Worthy of so much more.  Gaslit by an angry boar."
+        }
+      ]
+    },
+    {
+      "name": "Chorus 1",
+      "repeat": 2,
+      "lines": [
+        {
+          "chords": "Bm | Bm",
+          "lyrics": "Unbreakable, never gonna break"
+        },
+        {
+          "chords": "G | G",
+          "lyrics": "Unshakable, everyday I take"
+        },
+        {
+          "chords": "Em | Em | F#7 | F#7",
+          "lyrics": "Unmistakable, you'll recognize me in the light (never gonna break)"
+        }
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "lines": [
+        {
+          "chords": "Em | Em | Em | Em",
+          "lyrics": "Tired of being a refugee, trying to be who you want me to be"
+        },
+        {
+          "chords": "A | A | Em | Em",
+          "lyrics": "I finally stand on stable ground, I won't give up on truth. "
+        },
+        {
+          "chords": "C | A | Em | Em",
+          "lyrics": "Long days and sleepless nights, I fight for love and I fight for life"
+        },
+        {
+          "chords": "Em | Em | Em | Em",
+          "lyrics": "Through the storm, I hold on with my might"
+        },
+        {
+          "chords": "A | A | Em | Em",
+          "lyrics": "See it through til the end, do my spirit right"
+        },
+        {
+          "chords": "C | A | Em | Em",
+          "lyrics": "Through the fire and the rain, I rise to the top and grind through the pain."
+        }
+      ]
+    },
+    {
+      "name": "Chorus 2",
+      "repeat": 2,
+      "lines": [
+        {
+          "chords": "Bm | Bm",
+          "lyrics": "Unbreakable, never gonna break"
+        },
+        {
+          "chords": "G | G",
+          "lyrics": "Unshakable, everyday I take"
+        },
+        {
+          "chords": "Em | Em | F#7 | F#7",
+          "lyrics": "Unmistakable, you'll recognize me in the light (never gonna break)"
+        }
+      ]
+    }
+  ]
+}
