@@ -21,7 +21,7 @@ def test_image_and_pdf_dependencies_exclude_audited_affected_versions() -> None:
     pillow = _requirement_for("Pillow").specifier
     pypdf = _requirement_for("pypdf").specifier
 
-    assert not pillow.contains("12.3.0")
+    assert not pillow.contains("12.9.9")
     assert pillow.contains("13.0.0")
     assert not pypdf.contains("6.21.3")
     assert pypdf.contains("6.21.4")
