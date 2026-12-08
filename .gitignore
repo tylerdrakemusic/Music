@@ -53,7 +53,7 @@ Thumbs.db
 .env*
 *.env
 secrets.*
-.cookies.json
+*.cookies.json
 *.key
 *.pem
 
