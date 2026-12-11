@@ -1,12 +1,12 @@
 {
   "title": "Unbreakable",
-  "artist": "Tyler James Drake",
-  "original_artist": "",
+  "artist": "Tyler James Drake + Anne Freeman",
+  "original_artist": "Tyler James Drake",
   "key": "Em",
   "bpm": "133",
   "sections": [
     {
-      "name": "Intro",
+      "name": "Instumental Intro",
       "lines": [
         {
           "chords": "Em9 | Em9 | A7sus4 | A7sus4",
@@ -27,7 +27,7 @@
         },
         {
           "chords": "A | A | Em | Em",
-          "lyrics": "Feels like thorns cutting through my skin with every battle why you keeping score?."
+          "lyrics": "Feels like thorns cutting my skin with every battle why you keeping score?."
         },
         {
           "chords": "C | A | Em | Em",
@@ -39,7 +39,7 @@
         },
         {
           "chords": "A | A | Em | Em",
-          "lyrics": "When can I get to the other side?  Find my peace, I won't concede."
+          "lyrics": "Trying to get to the other side?  Find my peace, I won't concede."
         },
         {
           "chords": "C | A | Em | Em",
@@ -53,15 +53,27 @@
       "lines": [
         {
           "chords": "Bm | Bm",
-          "lyrics": "Unbreakable, never gonna break"
+          "lyrics": "Unbreakable, never looking back"
         },
         {
           "chords": "G | G",
-          "lyrics": "Unshakable, everyday I take"
+          "lyrics": "Unshakable, standing on my own"
         },
         {
           "chords": "Em | Em | F#7 | F#7",
-          "lyrics": "Unmistakable, you'll recognize me in the light (never gonna break)"
+          "lyrics": "Unmistakable, you won't find me on bending knee"
+        },
+        {
+          "chords": "Bm | Bm",
+          "lyrics": "Unbreakable, watch me walk away"
+        },
+        {
+          "chords": "G | G",
+          "lyrics": "Unshakable, taking back my life"
+        },
+        {
+          "chords": "Em | Em | F#7 | F#7",
+          "lyrics": "Unmistakable, never be what I need"
         }
       ]
     },
@@ -70,45 +82,70 @@
       "lines": [
         {
           "chords": "Em | Em | Em | Em",
-          "lyrics": "Tired of being a refugee, trying to be who you want me to be"
+          "lyrics": "Tired of being your refugee, tired of being who you want me to be"
         },
         {
           "chords": "A | A | Em | Em",
-          "lyrics": "I finally stand on stable ground, I won't give up on truth. "
+          "lyrics": "I finally stand on stable ground, I ain't givin' up on me. "
         },
         {
           "chords": "C | A | Em | Em",
-          "lyrics": "Long days and sleepless nights, I fight for love and I fight for life"
+          "lyrics": "I ain't giving on me, I ain't down with survival mode.  No more fight or flight, gonna ghost your bite. "
         },
         {
           "chords": "Em | Em | Em | Em",
-          "lyrics": "Through the storm, I hold on with my might"
+          "lyrics": "Skies are clearing, my spirit soars, I made it end, done cut the chord."
         },
         {
           "chords": "A | A | Em | Em",
-          "lyrics": "See it through til the end, do my spirit right"
+          "lyrics": "Out of danger of anyone who keeps me small, no you can't provoke me, won't take the fall. "
         },
         {
           "chords": "C | A | Em | Em",
-          "lyrics": "Through the fire and the rain, I rise to the top and grind through the pain."
+          "lyrics": "Don't wanna live your shame, I rise to the top and grind through the pain."
         }
       ]
     },
     {
-      "name": "Chorus 2",
+      "name": "Chorus 1",
       "repeat": 2,
       "lines": [
         {
           "chords": "Bm | Bm",
-          "lyrics": "Unbreakable, never gonna break"
+          "lyrics": "Unbreakable, never looking back"
         },
         {
           "chords": "G | G",
-          "lyrics": "Unshakable, everyday I take"
+          "lyrics": "Unshakable, standing on my own"
         },
         {
           "chords": "Em | Em | F#7 | F#7",
-          "lyrics": "Unmistakable, you'll recognize me in the light (never gonna break)"
+          "lyrics": "Unmistakable, you won't find me on bending knee"
+        },
+        {
+          "chords": "Bm | Bm",
+          "lyrics": "Unbreakable, watch me walk away"
+        },
+        {
+          "chords": "G | G",
+          "lyrics": "Unshakable, taking back my life"
+        },
+        {
+          "chords": "Em | Em | F#7 | F#7",
+          "lyrics": "Unmistakable, never be what I need"
+        }
+      ]
+    },
+    {
+      "name": "Instumental Outro",
+      "lines": [
+        {
+          "chords": "Em9 | Em9 | A7sus4 | A7sus4",
+          "lyrics": ""
+        },
+        {
+          "chords": "Em9 | Em9 | A7sus4 | A7sus4",
+          "lyrics": ""
         }
       ]
     }
